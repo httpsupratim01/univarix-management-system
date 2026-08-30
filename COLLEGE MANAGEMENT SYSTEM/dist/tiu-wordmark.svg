@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220" role="img" aria-labelledby="title">
+  <title>Techno India University West Bengal</title>
+  <circle cx="96" cy="92" r="66" fill="#ed1c24"/>
+  <path fill="#fff" d="M82 47h29L99 83h25l-9 27H91l-13 43H49l13-43H43l9-27h19l8-25c2-6 2-8 3-11Z"/>
+  <path fill="#fff" d="M114 57h28l-34 96H80l25-73c3-8 5-15 9-23Z"/>
+  <text x="190" y="91" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="700" fill="#141414">TECHNO INDIA UNIVERSITY</text>
+  <line x1="190" y1="111" x2="710" y2="111" stroke="#141414" stroke-width="2"/>
+  <text x="312" y="150" font-family="Georgia, 'Times New Roman', serif" font-size="25" letter-spacing="10" fill="#141414">WEST BENGAL</text>
+</svg>

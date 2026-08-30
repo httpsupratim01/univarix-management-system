@@ -1,0 +1,6 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title>Univarix logo</title>
+  <rect width="512" height="512" rx="128" fill="#6D28D9"/>
+  <path d="M142 133H206V282C206 331 226 356 266 356C306 356 326 331 326 282V133H390V286C390 369 344 416 266 416C188 416 142 369 142 286V133Z" fill="white"/>
+  <path d="M322 118H398L316 249H242L322 118Z" fill="#DDD6FE"/>
+</svg>

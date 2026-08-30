@@ -1,0 +1,15 @@
+{
+  "name": "college-management-system-workspace",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix \"COLLEGE MANAGEMENT SYSTEM\" run dev",
+    "api": "npm --prefix \"COLLEGE MANAGEMENT SYSTEM\" run django:run",
+    "build": "npm --prefix \"COLLEGE MANAGEMENT SYSTEM\" run build",
+    "install:app": "npm --prefix \"COLLEGE MANAGEMENT SYSTEM\" install",
+    "seed": "npm --prefix \"COLLEGE MANAGEMENT SYSTEM\" run seed",
+    "django:install": "npm --prefix \"COLLEGE MANAGEMENT SYSTEM\" run django:install",
+    "django:migrate": "npm --prefix \"COLLEGE MANAGEMENT SYSTEM\" run django:migrate",
+    "django:seed": "npm --prefix \"COLLEGE MANAGEMENT SYSTEM\" run django:seed",
+    "django:run": "npm --prefix \"COLLEGE MANAGEMENT SYSTEM\" run django:run"
+  }
+}
